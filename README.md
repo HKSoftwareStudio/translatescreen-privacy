@@ -1,0 +1,1 @@
+# translatescreen-privacy
